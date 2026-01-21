@@ -1,6 +1,6 @@
-Greetings, my name is Julian,
+Hey I'm Julian,
 
-I am a Data Scientist, initially trained as a Statistician, living in Switzerland, programming mostly in the R language, also Python and others.
+A Data Scientist from Switzerland, initially trained as a Statistician, programming mostly in the R language, also Python and others.
 
 <img src="/assets/GitHub.JPG" width="780">
 
