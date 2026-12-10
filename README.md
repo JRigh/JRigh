@@ -2,6 +2,7 @@ Hey I'm Julian,
 
 A Data Scientist from Switzerland, initially trained as a Statistician.
 
+<!--
 <img src="/assets/GitHub.JPG" width="780">
 
 ## Skills
@@ -23,13 +24,15 @@ A Data Scientist from Switzerland, initially trained as a Statistician.
 
 % - Switzerland
 % - Spain
+-->
+
 
 ## Education
 
 - Bsc. Business Administration (HES-SO University of Applied Science, Fribourg, 2016)
 - Msc. Statistics (University of Neuchâtel, 2019)
-- external PhD. candidate in Statistics and scientific collaborator (University of Fribourg, ongoing as of 2022. 
-  Research area: fuzzy logic, fuzzy set theory, fuzzy statistical inference)
+- external PhD. candidate in Statistics (University of Fribourg, ongoing as of 2022. 
+  Research area: fuzzy statistics)
 
 ## Affiliation
 
