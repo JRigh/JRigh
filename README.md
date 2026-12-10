@@ -1,6 +1,6 @@
 Hey I'm Julian,
 
-A Data Scientist from Switzerland, initially trained as a Statistician, programming mostly in the R language, also Python and others.
+A Data Scientist from Switzerland, initially trained as a Statistician.
 
 <img src="/assets/GitHub.JPG" width="780">
 
@@ -8,21 +8,21 @@ A Data Scientist from Switzerland, initially trained as a Statistician, programm
 
 - Descriptive statistics
 - Data visualization
-- Monte Carlo simulations and ressampling methods
+- Monte Carlo simulations and resampling methods
 - Statistical modeling and inference
 
-## IT
+% ## IT
 
-<img src="/assets/IT.JPG" width="650">
+% <img src="/assets/IT.JPG" width="650">
 
-## Languages
+% ## Languages
 
-<img src="/assets/Languages.JPG" width="420">
+% <img src="/assets/Languages.JPG" width="420">
 
-## Citizenships
+% ## Citizenships
 
-- Switzerland
-- Spain
+% - Switzerland
+% - Spain
 
 ## Education
 
