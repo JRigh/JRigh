@@ -29,10 +29,9 @@ A Data Scientist from Switzerland, initially trained as a Statistician.
 
 ## Education
 
-- Bsc. Business Administration (HES-SO University of Applied Science, Fribourg, 2016)
+- Bsc. Business Administration (HES-SO Fribourg, 2016)
 - Msc. Statistics (University of Neuchâtel, 2019)
-- external PhD. candidate in Statistics (University of Fribourg,  
-  Research area: fuzzy statistics)
+- external PhD. candidate in Statistics (University of Fribourg, Research area: fuzzy statistics)
 
 <!--
 ## Affiliation
