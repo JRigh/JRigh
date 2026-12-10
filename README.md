@@ -34,6 +34,7 @@ A Data Scientist from Switzerland, initially trained as a Statistician.
 - external PhD. candidate in Statistics (University of Fribourg, ongoing as of 2022. 
   Research area: fuzzy statistics)
 
+<!--
 ## Affiliation
 
 - The Swiss Statistical Society (SSS)
@@ -61,3 +62,5 @@ A Data Scientist from Switzerland, initially trained as a Statistician.
 Please reach out for information/inquiries.
 
 <a href="https://www.buymeacoffee.com/julianrighs" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/default-orange.png" alt="Buy Me A Coffee" height="41" width="174"></a>
+
+-->
